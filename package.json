@@ -1,0 +1,12 @@
+{
+  "name": "favourite-lyrics",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "new-entry": "zx new-entry.mjs"
+  },
+  "dependencies": {
+    "zx": "^8.2.4"
+  }
+}
